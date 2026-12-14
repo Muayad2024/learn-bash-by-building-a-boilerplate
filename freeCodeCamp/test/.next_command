@@ -187,3 +187,4 @@ find header.png
 pwd
 cd /workspace/project/website/images
 mv header.png ..
+ls --color=auto
