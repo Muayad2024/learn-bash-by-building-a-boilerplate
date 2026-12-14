@@ -260,3 +260,6 @@ echo I made this boilerplate /workspace/project/website/README.md
 echo I made this boilerplate README.md
 echo I made this boilerplate README.md
 echo I made this boilerplate >> README.md
+more
+echo I made this boilerplate >> README.md
+more README.md
