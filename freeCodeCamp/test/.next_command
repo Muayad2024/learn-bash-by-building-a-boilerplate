@@ -240,3 +240,4 @@ cd website
 pwd
 cd ../../..
 touch client/assets/fonts/roboto-light.woff
+find client/assets/fonts
