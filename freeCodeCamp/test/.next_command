@@ -248,3 +248,4 @@ find
 rm --help
 rm -r /workspace/project/website/client/assets/fonts
 rm -r /workspace/project/website/fonts
+ls --color=auto
