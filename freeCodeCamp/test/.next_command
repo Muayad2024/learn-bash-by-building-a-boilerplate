@@ -233,3 +233,10 @@ touch roboto-bold.woff client/assets/fonts
 cd client/assets/fonts
 touch roboto-bold.woff
 touch client/assets/fonts/roboto-bold.woff
+touch client/assets/fonts/roboto-light.woff
+touch client/assets/fonts/roboto-bold.woff
+touch client/assets/fonts/roboto-light.woff
+cd website
+pwd
+cd ../../..
+touch client/assets/fonts/roboto-light.woff
