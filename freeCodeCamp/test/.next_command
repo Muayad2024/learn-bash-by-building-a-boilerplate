@@ -223,3 +223,4 @@ find -name icons
 mv CodeAlly.svg ./client/assets/icons
 mv CodeAlly.svg ./icons
 mv CodeAlly.svg client/assets/icons
+find
