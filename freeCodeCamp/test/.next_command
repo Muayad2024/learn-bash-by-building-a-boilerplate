@@ -204,3 +204,4 @@ find
 rmdir /workspace/project/website/images
 rm website/images/background.jpg
 rm /workspace/project/website/images/background.jpg
+rmdir /workspace/project/website/images
