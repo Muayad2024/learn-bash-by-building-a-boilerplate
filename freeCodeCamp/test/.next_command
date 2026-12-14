@@ -241,3 +241,5 @@ pwd
 cd ../../..
 touch client/assets/fonts/roboto-light.woff
 find client/assets/fonts
+touch lato-bold.ttf client/assets/fonts
+touch client/assets/fonts/lato-bold.ttf
