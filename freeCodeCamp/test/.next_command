@@ -206,3 +206,15 @@ rm website/images/background.jpg
 rm /workspace/project/website/images/background.jpg
 rmdir /workspace/project/website/images
 ls --color=auto
+mkdir pwd
+cd..
+cd ..
+cd ..
+find -name assets
+cd ./project/website/client/assets
+mkdir icons
+mkdir icons
+mkdir client/assets/icons
+cd ..
+cd ..
+mkdir client/assets/icons
