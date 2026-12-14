@@ -253,3 +253,4 @@ touch package.json /workspace/project/website
 touch server.js /workspace/project/website
 touch README.md /workspace/project/website
 ls --color=auto
+echo Yay!
