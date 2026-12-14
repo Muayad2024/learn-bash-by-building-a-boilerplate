@@ -160,3 +160,30 @@ touch background.jpg
 cd ../../..
 cd images
 ls --color=auto
+mv header.png website
+mv header.png website ..
+mv header.png /..
+mv header.png ..
+mv header.png website
+mv header.png ..
+mv header.png /..
+mv header.png website ..
+mv header.png website/..
+mv header.png ..
+mv header.png ..website
+mv header.png website
+mv header.png ..
+mv header.png ..
+cd /workspace/project/website/images
+mv header.png ..
+find header.png
+cd ..
+cd ..
+cd ..
+cd ..
+cd ..
+mv header.png website
+find header.png
+pwd
+cd /workspace/project/website/images
+mv header.png ..
