@@ -284,3 +284,4 @@ find
 find website-boilerplate
 clear
 echo goodbye terminal
+exit
