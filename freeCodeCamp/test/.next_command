@@ -251,3 +251,4 @@ rm -r /workspace/project/website/fonts
 ls --color=auto
 touch package.json /workspace/project/website
 touch server.js /workspace/project/website
+touch README.md /workspace/project/website
