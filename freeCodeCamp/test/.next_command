@@ -202,3 +202,5 @@ mv footer.jpeg client/assets/images
 mv images/footer.jpeg client/assets/images
 find
 rmdir /workspace/project/website/images
+rm website/images/background.jpg
+rm /workspace/project/website/images/background.jpg
