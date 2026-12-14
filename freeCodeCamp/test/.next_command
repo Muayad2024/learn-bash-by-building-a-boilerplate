@@ -249,3 +249,4 @@ rm --help
 rm -r /workspace/project/website/client/assets/fonts
 rm -r /workspace/project/website/fonts
 ls --color=auto
+touch package.json /workspace/project/website
