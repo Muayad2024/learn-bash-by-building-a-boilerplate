@@ -109,3 +109,4 @@ mkdir images
 ls --color=auto
 cp images background.jpg
 cp background.jpg images
+cd images
